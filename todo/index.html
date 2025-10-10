@@ -7,13 +7,38 @@
     <title>Todo app</title>
   </head>
   <body>
-
     <div class="container">
       <div class="stats-container">
-
+        <div class="details">
+          <h1>Todo App</h1>
+          <p>Keep it up!</p>
+          <div id="progressBar">
+            <div id="progress"></div>
+          </div>
+        </div>
+        <div class="stats-numbers">
+          <p id="numbers">0 / 0</p>
+        </div>
       </div>
-    </div>
+    <form>
+        <input id="inputText" type="text" placeholder="Write your text here" autocomplete="off" />
+        <button id="addButton" type="submit">+</button>
+      </form>
 
+      <ul id="task-list">
+        	  <!-- <div class="taskItem">
+            <div class="task ${item.completed ? 'completed' : ''}">
+              <input type="checkbox" class="checkbox" ${item.completed ? 'checked' : ''}/>
+              <p>${item.text}</p>
+            </div>
+            <div class="icons">
+              <img src="./img/edit.png" alt="" onClick="editTask(${index})">
+              <img src="./img/bin.png" alt="">
+            </div>
+          </div> -->
+      </ul>
+    </div>
     <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tsparticles/confetti@3.0.3/tsparticles.confetti.bundle.min.js"></script>
   </body>
 </html>
