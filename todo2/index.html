@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Toast Notification</title>
+  </head>
+  <body>
+
+      <div class="todo-container">
+
+        <button class="mode-toggle" id="mode-toggle" title="Toggle dark mode">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+
+        <h1>To-Do List</h1>
+
+        <div class="them-selector">
+          <div class="them-btn active" style="background: linear-gradient(135deg, #8a2be2, #00C6FB);" data-theme="purple-blue" style="--i: 0"></div>
+          <div class="them-btn" style="background: linear-gradient(135deg, #FF4d4d, #fdcb6e);" data-theme="red-yellow" style="--i: 0"></div>
+          <div class="them-btn" style="background: linear-gradient(135deg, #00b894, #0984e3);" data-theme="purple-pink" style="--i: 0"></div>
+          <div class="them-btn" style="background: linear-gradient(135deg, #6c5ce7,#fd79e8);" data-theme="green-blue" style="--i: 0"></div>
+          <div class="them-btn" style="background: linear-gradient(135deg, #e17055, #fdcb6e);" data-theme="orange-yellow" style="--i: 0"></div>
+        </div>
+
+        <div class="add-task">
+          <input type="text" id="new-task" placeholder="Add a new task ..." autocomplete="off">
+          <button id="add-btn"><i class="fa-solid fa-plus"></i>Add</button>
+        </div>
+
+        <div class="datetime-input">
+          <input type="date" id="task-date" class="data-input">
+          <input type="time" id="task-time" class="time-input">
+        </div>
+
+        <div class="task-stats">
+          <div id="total-task">0 tasks</div>
+          <div id="complete-task">0 Completed</div>
+        </div>
+
+        <div class="task-filters">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="active">Active</button>
+          <button class="filter-btn" data-filter="completed">Completed</button>
+        </div>
+
+        <div class="task-list" id="task-list">
+          <div class="empty-state">
+            <i class="fas fa-tasks"></i>
+            <h3>No tasks yet!</h3>
+            <p>Add your first task to get started</p>
+          </div>
+        </div>
+
+        <div class="property-selector-container">
+          <div class="property-selector">
+            <span class="property-label">Property</span>
+            <div class="propery-options">
+              <div class="property-option" data-property="High"></div>
+              <div class="property-option" data-property="Medium"></div>
+              <div class="property-option" data-property="Low"></div>
+            </div>
+            <div class="property-slider" id="property-slider"></div>
+          </div>
+        </div>
+
+      </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
